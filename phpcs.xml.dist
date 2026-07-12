@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<ruleset name="Company Catalog">
+    <description>WordPress Coding Standards for the company catalog project.</description>
+
+    <file>wp-content/plugins/company-catalog</file>
+    <file>wp-content/themes/company-directory</file>
+
+    <exclude-pattern>*/assets/dist/*</exclude-pattern>
+    <exclude-pattern>*/vendor/*</exclude-pattern>
+    <exclude-pattern>*/node_modules/*</exclude-pattern>
+
+    <arg name="basepath" value="."/>
+    <arg name="colors"/>
+    <arg value="sp"/>
+
+    <config name="testVersion" value="8.1-"/>
+
+    <rule ref="WordPress-Extra"/>
+    <rule ref="WordPress-Docs"/>
+
+    <rule ref="WordPress.WP.I18n">
+        <properties>
+            <property name="text_domain" type="array">
+                <element value="company-catalog"/>
+                <element value="company-directory"/>
+            </property>
+        </properties>
+    </rule>
+
+    <rule ref="WordPress.Files.FileName">
+        <exclude-pattern>*/src/*</exclude-pattern>
+    </rule>
+</ruleset>

@@ -1,0 +1,22 @@
+{
+  "name": "kirill/wordpress-company-catalog",
+  "description": "A maintainable WordPress company catalog test assignment.",
+  "type": "project",
+  "license": "proprietary",
+  "require-dev": {
+    "dealerdirect/phpcodesniffer-composer-installer": "^1.0",
+    "squizlabs/php_codesniffer": "^3.13",
+    "wp-coding-standards/wpcs": "^3.2"
+  },
+  "scripts": {
+    "lint": "phpcs -p",
+    "lint:php": "phpcs -p",
+    "fix:php": "phpcbf -p"
+  },
+  "config": {
+    "allow-plugins": {
+      "dealerdirect/phpcodesniffer-composer-installer": true
+    },
+    "sort-packages": true
+  }
+}
